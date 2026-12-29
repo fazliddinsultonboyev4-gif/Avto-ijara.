@@ -1,0 +1,27 @@
+```gitignore
+# Maxfiy database sozlamalari
+/config/database.php
+
+# Bir martalik admin yaratish fayli
+/create_admin.php
+
+# Sinov fayllari
+/test_db.php
+/cars_test.php
+
+# Python va vaqtinchalik fayllar
+__pycache__/
+*.pyc
+
+# Muhit sozlamalari
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Tizim fayllari
+Thumbs.db
+.DS_Store
+```
